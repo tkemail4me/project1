@@ -1,4 +1,4 @@
-# Project 1
+# Project 1 - Vending Machine GUI
 
 Project 1 consists of two files: vending_machine_TK.py and test_vending_machine_TK.py.
 
